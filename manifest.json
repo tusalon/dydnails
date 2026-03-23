@@ -1,20 +1,20 @@
 {
-  "name": "Daya Nails ",
-  "short_name": "Daya",
+  "name": "DYD Nails",
+  "short_name": "DYD",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/daya-nails-/",
-  "scope": "/daya-nails-/",
+  "start_url": "/dyd-nails/",
+  "scope": "/dyd-nails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/daya-nails-/icons/icon-192x192.png",
+      "src": "/dyd-nails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/daya-nails-/icons/icon-512x512.png",
+      "src": "/dyd-nails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
