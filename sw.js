@@ -2,21 +2,21 @@
 
 const CACHE_NAME = 'dyd-nails-v1';
 const urlsToCache = [
-  '/dyd-nails/',
-  '/dyd-nails/index.html',
-  '/dyd-nails/admin.html',
-  '/dyd-nails/admin-login.html',
-  '/dyd-nails/setup-wizard.html',
-  '/dyd-nails/editar-negocio.html',
-  '/dyd-nails/manifest.json',
-  '/dyd-nails/icons/icon-72x72.png',
-  '/dyd-nails/icons/icon-96x96.png',
-  '/dyd-nails/icons/icon-128x128.png',
-  '/dyd-nails/icons/icon-144x144.png',
-  '/dyd-nails/icons/icon-152x152.png',
-  '/dyd-nails/icons/icon-192x192.png',
-  '/dyd-nails/icons/icon-384x384.png',
-  '/dyd-nails/icons/icon-512x512.png'
+  '/dydnails/',
+  '/dydnails/index.html',
+  '/dydnails/admin.html',
+  '/dydnails/admin-login.html',
+  '/dydnails/setup-wizard.html',
+  '/dydnails/editar-negocio.html',
+  '/dydnails/manifest.json',
+  '/dydnails/icons/icon-72x72.png',
+  '/dydnails/icons/icon-96x96.png',
+  '/dydnails/icons/icon-128x128.png',
+  '/dydnails/icons/icon-144x144.png',
+  '/dydnails/icons/icon-152x152.png',
+  '/dydnails/icons/icon-192x192.png',
+  '/dydnails/icons/icon-384x384.png',
+  '/dydnails/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/dyd-nails/icons/icon-192x192.png');
+            return caches.match('/dydnails/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
